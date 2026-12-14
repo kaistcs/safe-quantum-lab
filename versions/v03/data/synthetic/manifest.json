@@ -34,5 +34,14 @@
   "noise": 0.03,
   "positives": 819,
   "created": "2026-12-07"
+ },
+ {
+  "file": "synthetic_seed202650_2026-12-14.csv",
+  "seed": 202650,
+  "n": 2750,
+  "cut": 0.46,
+  "noise": 0.03,
+  "positives": 805,
+  "created": "2026-12-14"
  }
 ]
